@@ -114,3 +114,37 @@ dataset {
 ul {
   padding: 0;
 }
+
+/* Loss record groups - collapsible sections */
+.loss-group {
+  margin-bottom: 4px;
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+}
+
+.loss-group-summary {
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: 600;
+  background-color: #f9f9f9;
+  list-style: revert;
+}
+
+.loss-group-summary:hover {
+  background-color: #f0f0f0;
+}
+
+.loss-group-summary .badge {
+  margin-left: 6px;
+  font-weight: normal;
+}
+
+.loss-group-descriptions {
+  margin: 0;
+  padding: 6px 10px 6px 30px;
+  font-size: 90%;
+}
+
+.loss-group-descriptions li {
+  margin-bottom: 3px;
+}
